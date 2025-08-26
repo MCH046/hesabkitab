@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yol Ölçən</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: url(pexels-photo-8902428.jpeg) no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 17px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            backdrop-filter: blur(5px);
+            margin-top: 60px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        input[type="number"] {
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            width: 200px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        #netice {
+            margin-top: 25px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        footer {
+            margin-top: auto;
+            background-color: (0, 0, 0, 0.7);
+            color: white;
+            text-align: center;
+            width: 100%;
+            position: relative;
+            bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Yol Ölçən</h1>
+
+        <h3 for="suret">Sürət</h3>
+        <input type="number" id="suret"><br>
+
+        <hr>
+        <h3 for="km">Məsafə (km)</h3>
+        <input type="number" id="km"><br>
+
+        <button onclick="hesabla()">Hesabla</button>
+
+        <div id="netice"></div>
+    </div>
+
+    <footer>
+        &copy; 2025 Yol Ölçən Qaqaşdar | Design By Kakash
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
